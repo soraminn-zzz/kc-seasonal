@@ -3,6 +3,7 @@ import { loadCatalog, type Catalog } from "./api";
 import { groupStages, type Entry } from "./entries";
 import { applyFilters, emptyFilters, entryFavorite, entryOwned, modesOf, type Filters } from "./filter";
 import type { Ownership } from "./ownership";
+import { contactEmail } from "./config";
 import { useStored } from "./storage";
 import { GraphicCard } from "./components/GraphicCard";
 import { DetailDialog } from "./components/DetailDialog";
@@ -234,11 +235,16 @@ export function App() {
       <footer className="site-footer">
         <div className="wrap">
           <p>
-            非公式のファンサイトです。『艦隊これくしょん -艦これ-』の画像の著作権は権利者に帰属します。権利者からの削除依頼には速やかに対応します。
+            非公式のファンサイトです。『艦隊これくしょん -艦これ-』の画像の著作権は権利者に帰属します。
           </p>
           <p>
             季節グラの一覧: <a href="https://en.kancollewiki.net/Seasonal">English KanColle Wiki</a>（CC BY-NC-SA 4.0）／分類: <a href="https://wikiwiki.jp/kancolle/">艦隊これくしょん -艦これ- 攻略 Wiki</a>
           </p>
+          {contactEmail && (
+            <p>
+              お問い合わせ: <a href={`mailto:${contactEmail}`}>{contactEmail}</a>
+            </p>
+          )}
         </div>
       </footer>
 
