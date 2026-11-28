@@ -1,0 +1,1137 @@
+{
+  "_note": "Hand-written corrections for import-seasonal. files: ship/year fixes. page_years: years of season pages without one. missing_normals: damaged images whose normal image exists on the English wiki but is not listed on the Seasonal page (checked 2026-11-28). skip_files: files left out. section_map: English wiki event -> Japanese wiki (wikiwiki.jp/kancolle 艦娘カード一覧(期間限定グラフィック)) sections it may belong to, first = default. section_categories: season of each section. ja_name_aliases: Japanese wiki ship name -> English wiki ship name. pairs: damaged image -> normal image when names and order do not tell. extra_items: English wiki images not listed on the Seasonal page. mode_keywords / mode_by_event: mode names for graphics that no Japanese wiki entry matches (after the most common mode of the same section, year and event); the event defaults are generic names chosen by the AI (2026-11-29).",
+  "files": {
+    "KanMusu334Summer.png": {
+      "ship": "Etorofu",
+      "reason": "caption has no ship name; listed under DE, and 334 is Etorofu's card number"
+    },
+    "KanMusu334IceFestivalCG.png": {
+      "ship": "Etorofu Kai",
+      "reason": "caption 'Kai Summer 2018 Shaved Ice Mode' under DE; 334 is Etorofu's card number"
+    },
+    "KanMusu681Summer2019.png": {
+      "ship": "Samuel B. Roberts Kai",
+      "reason": "caption 'Samuel B. Kai 2019'; 681 is Samuel B. Roberts Kai's ship ID"
+    },
+    "KanMusu251Nakau.png": {
+      "ship": "Mizuho",
+      "reason": "caption has no ship name; listed under Aux, and 251 is Mizuho's card number"
+    },
+    "Richard P.Leary Full Fall 2025.png": {
+      "ship": "Richard P. Leary",
+      "reason": "file name spells 'P.Leary' without a space"
+    },
+    "Richard P.Leary Kai Full Fall 2025.png": {
+      "ship": "Richard P. Leary Kai",
+      "reason": "file name spells 'P.Leary' without a space"
+    },
+    "KanMusu245Nakau.png": {
+      "ship": "Akitsushima",
+      "reason": "the English wiki caption says Mizuho, but the Japanese wiki lists card 245 (245_Nakau) as 秋津洲(親子丼mode); 245 is Akitsushima's card number"
+    },
+    "Shigure Kai Full Winter Uniform 2023.png": {
+      "ship": "Shigure Kai San",
+      "reason": "file name says 'Shigure Kai', but the winter uniform belongs to Shigure Kai San (English wiki Uniforms table; Japanese wiki 時雨改三(秋冬mode))"
+    },
+    "562 Ship Full Johnston Rainy Season 2020.png": {
+      "sections": [
+        "春の花束(周年記念)"
+      ],
+      "reason": "named 'Rainy Season' on the English wiki, but the image holds a bouquet; the Japanese wiki lists Johnston(春の花束mode) 2020 and no rainy season graphic (checked by viewing the image, 2026-11-28)"
+    },
+    "Ooyodo NPC Spring.png": {
+      "ship": "Ooyodo Kai",
+      "sections": [
+        "すき家コラボ"
+      ],
+      "reason": "named 'NPC' on the English wiki, but the image is the ship girl (with rigging) holding a gyudon bowl: the Sukiya collaboration graphic, Japanese wiki 大淀改 牛丼mode (checked by viewing the image, 2026-11-28)"
+    },
+    "Ooyodo NPC Spring2.png": {
+      "ship": "Ooyodo Kai",
+      "sections": [
+        "すき家コラボ"
+      ],
+      "reason": "named 'NPC' on the English wiki, but the image is the ship girl (with rigging) holding a gyudon bowl: the Sukiya collaboration graphic, Japanese wiki 大淀改 牛丼mode (checked by viewing the image, 2026-11-28); second expression of the same outfit"
+    },
+    "Akashi NPC Spring.png": {
+      "ship": "Akashi Kai",
+      "sections": [
+        "すき家コラボ"
+      ],
+      "reason": "named 'NPC' on the English wiki, but the image is the ship girl (with rigging) holding a gyudon bowl: the Sukiya collaboration graphic, Japanese wiki 明石改 牛丼mode (checked by viewing the image, 2026-11-28)"
+    },
+    "Akashi NPC Spring2.png": {
+      "ship": "Akashi Kai",
+      "sections": [
+        "すき家コラボ"
+      ],
+      "reason": "named 'NPC' on the English wiki, but the image is the ship girl (with rigging) holding a gyudon bowl: the Sukiya collaboration graphic, Japanese wiki 明石改 牛丼mode (checked by viewing the image, 2026-11-28); second expression of the same outfit"
+    },
+    "Asagumo Full Fall 2018.png": {
+      "ship": "Asagumo",
+      "year": 2018,
+      "sections": [
+        "冬季"
+      ],
+      "mode": "冬服mode",
+      "reason": "seasonal uniform change listed in the English wiki's Uniforms table (not on the Japanese wiki's list); added because the user chose to include everything (2026-11-28)"
+    },
+    "Yamagumo Fall 2018.png": {
+      "ship": "Yamagumo",
+      "year": 2018,
+      "sections": [
+        "冬季"
+      ],
+      "mode": "冬服mode",
+      "reason": "seasonal uniform change listed in the English wiki's Uniforms table (not on the Japanese wiki's list); added because the user chose to include everything (2026-11-28)"
+    },
+    "Minegumo Full Winter Uniform 2022.png": {
+      "ship": "Minegumo",
+      "year": 2022,
+      "sections": [
+        "冬季"
+      ],
+      "mode": "冬服mode",
+      "reason": "seasonal uniform change listed in the English wiki's Uniforms table (not on the Japanese wiki's list); added because the user chose to include everything (2026-11-28)"
+    },
+    "Natsugumo Full Winter Uniform 2022.png": {
+      "ship": "Natsugumo",
+      "year": 2022,
+      "sections": [
+        "冬季"
+      ],
+      "mode": "冬服mode",
+      "reason": "seasonal uniform change listed in the English wiki's Uniforms table (not on the Japanese wiki's list); added because the user chose to include everything (2026-11-28)"
+    },
+    "Natsugumo Kai Full Autumn 2022.png": {
+      "ship": "Natsugumo Kai",
+      "year": 2022,
+      "sections": [
+        "冬季"
+      ],
+      "mode": "冬服mode",
+      "reason": "seasonal uniform change listed in the English wiki's Uniforms table (not on the Japanese wiki's list); added because the user chose to include everything (2026-11-28)"
+    },
+    "Takanami Kai Ni Full Autumn 2021.png": {
+      "ship": "Takanami Kai Ni",
+      "year": 2021,
+      "sections": [
+        "冬季"
+      ],
+      "mode": "冬服mode",
+      "reason": "seasonal uniform change listed in the English wiki's Uniforms table (not on the Japanese wiki's list); added because the user chose to include everything (2026-11-28); the image shows the long-sleeved winter uniform"
+    },
+    "KanMusu343SummerCasualCG.png": {
+      "ship": "Naganami Kai Ni",
+      "year": 2018,
+      "sections": [
+        "夏季"
+      ],
+      "mode": "",
+      "reason": "English wiki image 'SummerCasual' of card 343 (Naganami Kai Ni), not listed on either wiki's list; year 2018 is a guess (uploaded in the 2019 batch of older files); added because the user chose to include everything (2026-11-28)"
+    },
+    "manual/01-normal.png": {
+      "ship": "Zuihou Kai Ni B",
+      "year": 2023,
+      "sections": [
+        "年末年始"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (年末年始 2023); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #1"
+    },
+    "manual/02-normal.png": {
+      "ship": "Fletcher Kai Mod.2",
+      "year": 2022,
+      "sections": [
+        "春の花束(周年記念)"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (春の花束(周年記念) 2022); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #2"
+    },
+    "manual/03-normal.png": {
+      "ship": "Fletcher Mk.II",
+      "year": 2022,
+      "sections": [
+        "春の花束(周年記念)"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (春の花束(周年記念) 2022); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #3"
+    },
+    "manual/04-normal.png": {
+      "ship": "Yuugumo Kai Ni",
+      "year": 2018,
+      "sections": [
+        "夏季"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2018); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #4"
+    },
+    "manual/05-normal.png": {
+      "ship": "Makigumo Kai Ni",
+      "year": 2021,
+      "sections": [
+        "夏季"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2021); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #5"
+    },
+    "manual/06-normal.png": {
+      "ship": "Kazagumo Kai Ni",
+      "year": 2021,
+      "sections": [
+        "夏季"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2021); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #6"
+    },
+    "manual/07-normal.png": {
+      "ship": "Okinami Kai Ni",
+      "year": 2021,
+      "sections": [
+        "夏季"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2021); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #7"
+    },
+    "manual/08-normal.png": {
+      "ship": "Takanami Kai Ni",
+      "year": 2021,
+      "sections": [
+        "夏季"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2021); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #8"
+    },
+    "manual/09-normal.png": {
+      "ship": "Asashimo Kai Ni",
+      "year": 2021,
+      "sections": [
+        "夏季"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2021); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #9"
+    },
+    "manual/10-normal.png": {
+      "ship": "Haruna Kai Ni C",
+      "year": 2023,
+      "sections": [
+        "夏季"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2023); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #10"
+    },
+    "manual/11-normal.png": {
+      "ship": "Fujinami Kai Ni",
+      "year": 2025,
+      "sections": [
+        "夏季"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2025); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #11"
+    },
+    "manual/12-normal.png": {
+      "ship": "Hamanami Kai Ni",
+      "year": 2025,
+      "sections": [
+        "夏季"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2025); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #12"
+    },
+    "manual/13-normal.png": {
+      "ship": "Hayashimo Kai Ni",
+      "year": 2025,
+      "sections": [
+        "夏季"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2025); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #13"
+    },
+    "manual/14-normal.png": {
+      "ship": "Hayanami Kai Ni",
+      "year": 2026,
+      "sections": [
+        "夏季"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2026); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #14"
+    },
+    "manual/15-normal.png": {
+      "ship": "Tamanami Kai Ni",
+      "year": 2026,
+      "sections": [
+        "夏季"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2026); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #15"
+    },
+    "manual/16-normal.png": {
+      "ship": "Suzunami Kai Ni",
+      "year": 2026,
+      "sections": [
+        "夏季"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists 涼波改二(夏服mode) 2026; image taken from kc-ko.com (艦娘画像（通常）, 涼波 改二（夏服）) at the user's request, 2026-11-29. Replaced the swimsuit image first taken here, which was the same picture as Suzunami Kai Ni Full Summer 2026.png",
+      "mode": "夏服mode"
+    },
+    "manual/17-normal.png": {
+      "ship": "Murasame",
+      "year": 2020,
+      "sections": [
+        "秋季"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (秋季 2020); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #17"
+    },
+    "manual/18-normal.png": {
+      "ship": "Murasame Kai Ni",
+      "year": 2020,
+      "sections": [
+        "秋季"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (秋季 2020); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #18"
+    },
+    "manual/19-normal.png": {
+      "ship": "Brooklyn Kai",
+      "year": 2022,
+      "sections": [
+        "秋季"
+      ],
+      "reason": "not on the English wiki; the Japanese wiki lists it (秋季 2022); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #19"
+    },
+    "manual/20-normal.png": {
+      "ship": "Murakumo Kai Ni",
+      "year": 2016,
+      "sections": [
+        "バレンタイン"
+      ],
+      "mode": "バレンタインmode",
+      "reason": "listed on kc-ko.com as 「叢雲 改二（2016-バレンタイン）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #20"
+    },
+    "manual/21-normal.png": {
+      "ship": "Akigumo",
+      "year": 2021,
+      "sections": [
+        "年末年始"
+      ],
+      "mode": "修羅場？mode",
+      "reason": "listed on kc-ko.com as 「秋雲（2021-修羅場？）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #21"
+    },
+    "manual/22-normal.png": {
+      "ship": "Fletcher Mk.II",
+      "year": 2023,
+      "sections": [
+        "春の花束(周年記念)"
+      ],
+      "mode": "10周年記念ホワイトドレスmode",
+      "reason": "listed on kc-ko.com as 「Fletcher改 Mk.II（2023-10周年記念ホワイトドレス）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #22"
+    },
+    "manual/23-normal.png": {
+      "ship": "Amagiri Kai Ni D",
+      "year": 2024,
+      "sections": [
+        "秋季"
+      ],
+      "mode": "ガチ魚屋mode",
+      "reason": "listed on kc-ko.com as 「天霧 改二丁（2024-ガチ魚屋）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #23"
+    },
+    "manual/24-normal.png": {
+      "ship": "Zuihou Kai Ni B",
+      "year": 2024,
+      "sections": [
+        "秋季"
+      ],
+      "mode": "ハロウィンmode",
+      "reason": "listed on kc-ko.com as 「瑞鳳 改二乙（2024-Halloween）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #24"
+    },
+    "manual/25-normal.png": {
+      "ship": "UIT-24",
+      "year": 2025,
+      "sections": [
+        "春の花束(周年記念)"
+      ],
+      "mode": "フォーマルmode",
+      "reason": "listed on kc-ko.com as 「UIT-24（2025-フォーマル）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #25"
+    },
+    "manual/26-normal.png": {
+      "ship": "I-503",
+      "year": 2025,
+      "sections": [
+        "春の花束(周年記念)"
+      ],
+      "mode": "フォーマルmode",
+      "reason": "listed on kc-ko.com as 「伊503（2025-フォーマル）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #26"
+    },
+    "manual/27-normal.png": {
+      "ship": "Gotland Andra",
+      "year": 2025,
+      "sections": [
+        "春の花束(周年記念)"
+      ],
+      "mode": "フォーマルドレスmode",
+      "reason": "listed on kc-ko.com as 「Gotland andra（2025-フォーマルドレス）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #27"
+    },
+    "manual/28-normal.png": {
+      "ship": "UIT-25",
+      "year": 2025,
+      "sections": [
+        "秋季"
+      ],
+      "mode": "ハロウィンmode",
+      "reason": "listed on kc-ko.com as 「UIT-25（2025-Halloween）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #28"
+    },
+    "manual/29-normal.png": {
+      "ship": "Akebono Kai Ni",
+      "year": 2025,
+      "sections": [
+        "春の花束(周年記念)"
+      ],
+      "mode": "パーティーmode",
+      "reason": "listed on kc-ko.com as 「曙 改二（2025-パーティ）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #29"
+    },
+    "manual/30-normal.png": {
+      "ship": "Zuikaku Kai",
+      "year": 2025,
+      "sections": [
+        "夏季"
+      ],
+      "mode": "水着mode",
+      "reason": "listed on kc-ko.com as 「瑞鶴改（2025-水着）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #30"
+    },
+    "manual/31-normal.png": {
+      "ship": "Zuikaku Kai Ni A",
+      "year": 2025,
+      "sections": [
+        "夏季"
+      ],
+      "mode": "水着mode",
+      "reason": "listed on kc-ko.com as 「瑞鶴 改二甲（2025-水着）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #31"
+    },
+    "Akigumo Kai Ni Full Wintry Beer Drinking 2023.png": {
+      "year": 2023,
+      "mode": "麦酒乾杯mode",
+      "reason": "the image shows a toast with a beer can in a red dress; kc-ko.com lists 秋雲 改二（2023-麦酒乾杯）; checked by viewing, 2026-11-29"
+    },
+    "Shiratsuyu Rainy Season.png": {
+      "sections": [
+        "梅雨の時季"
+      ],
+      "mode": "梅雨mode",
+      "reason": "listed under Miscellaneous on the English wiki; a rainy season graphic (file name), 2016"
+    },
+    "Jean Bart Full Spring 2026.png": {
+      "mode": "お出掛けmode",
+      "reason": "kc-ko.com lists Jean Bart（2026-【春】お出掛け私服）; mode name in the Japanese wiki's style"
+    },
+    "KanMusu251Fall.png": {
+      "mode": "秋の味覚mode",
+      "reason": "kc-ko.com lists 瑞穂（2018-秋の味覚？）"
+    },
+    "KanMusu132PostComiket.png": {
+      "year": 2018,
+      "mode": "打ち上げmode",
+      "reason": "the image shows Akigumo with a beer can and shopping bags after the Comiket (Japanese wiki: 年末年始 2018 秋雲(打ち上げmode)); checked by viewing, 2026-11-29",
+      "sections": [
+        "年末年始"
+      ]
+    },
+    "Akigumo Full Winter Comiket 2017 C2.png": {
+      "year": 2017,
+      "mode": "修羅場差分mode",
+      "reason": "the image shows Akigumo working on a tablet with a bandage (a deadline variant), not the after-party; the exact stage name is unknown; checked by viewing, 2026-11-29"
+    },
+    "Akigumo Kai Ni Full New Year 2023.png": {
+      "year": 2023,
+      "mode": "打上げ戦利品mode",
+      "reason": "the image shows Akigumo Kai Ni with a beer can and shopping bags (Japanese wiki: 年末年始 2023 秋雲改二(打上げ戦利品mode)); checked by viewing, 2026-11-29"
+    },
+    "KanMusu132Comiket2018.png": {
+      "sections": [
+        "クリスマス"
+      ],
+      "mode": "修羅場やや進捗mode",
+      "reason": "Akigumo has several 2018 graphics in the same section, so the match to the Japanese wiki entries (クリスマス 2018: 修羅場やや進捗 / 超修羅場 / 超スーパー修羅場) is pinned in the order the English wiki lists them"
+    },
+    "KanMusu132NearComiket2018.png": {
+      "sections": [
+        "クリスマス"
+      ],
+      "mode": "超修羅場mode",
+      "reason": "Akigumo has several 2018 graphics in the same section, so the match to the Japanese wiki entries (クリスマス 2018: 修羅場やや進捗 / 超修羅場 / 超スーパー修羅場) is pinned in the order the English wiki lists them"
+    },
+    "KanMusu132Haregi.png": {
+      "sections": [
+        "クリスマス"
+      ],
+      "mode": "超スーパー修羅場mode",
+      "reason": "Akigumo has several 2018 graphics in the same section, so the match to the Japanese wiki entries (クリスマス 2018: 修羅場やや進捗 / 超修羅場 / 超スーパー修羅場) is pinned in the order the English wiki lists them"
+    },
+    "Suzunami Kai Ni Full Summer 2026.png": {
+      "mode": "水着mode",
+      "reason": "the image is a swimsuit (checked by viewing, 2026-11-29); the Japanese wiki lists both 涼波改二(水着mode) and 涼波改二(夏服mode) for 2026"
+    }
+  },
+  "page_years": {
+    "Seasonal/Nakau_Collaboration": 2016
+  },
+  "missing_normals": {
+    "Washington Kai Full Valentines 2024 Damaged.png": "Washington Kai Full Valentines 2024.png"
+  },
+  "skip_files": {
+    "Hayanami Full Autumn 2022.png": "same image as Hayanami Full Halloween 2022.png (not on the Seasonal page; noted only)",
+    "Thonburi Kai Full Winter 2026.png": "same picture as Thonburi Kai Full New Year 2026.png (checked by viewing, 2026-11-28)",
+    "Maestrale Full Autumn 2022.png": "same picture as Maestrale Full Halloween 2022.png (checked by viewing, 2026-11-28)",
+    "Brooklyn Full Autumn 2022.png": "same file content as Brooklyn Full Halloween 2022.png (sha1)",
+    "Shimakaze 10th Anniversary.jpg": "official illustration with text, not an in-game graphic",
+    "Kanmusu213Fall.png": "same picture as the 'Fall 2018' file of the same ship (checked by viewing, 2026-11-28)",
+    "Kanmusu214Fall.png": "same picture as the 'Fall 2018' file of the same ship (checked by viewing, 2026-11-28)",
+    "Minegumo Full Autumn 2022.png": "same file content (sha1) as the 'Full Winter Uniform 2022' file of the same ship",
+    "Natsugumo Full Autumn 2022.png": "same file content (sha1) as the 'Full Winter Uniform 2022' file of the same ship",
+    "Kanmusu132Comiket3.png": "same picture as Akigumo Full Winter Comiket 2017 C2.png (checked by viewing, 2026-11-29)",
+    "Kanmusu132Comiket3Dmg.png": "damaged image of Kanmusu132Comiket3.png, which is left out as a duplicate"
+  },
+  "section_map": {
+    "New Year": [
+      "年末年始"
+    ],
+    "New Year Miko": [
+      "年末年始",
+      "節分"
+    ],
+    "End of Year": [
+      "年末年始"
+    ],
+    "Rice Porridge with Seven Herbs": [
+      "冬季",
+      "年末年始"
+    ],
+    "Casual Winter": [
+      "冬季",
+      "クリスマス"
+    ],
+    "Winter Comiket": [
+      "年末年始",
+      "クリスマス",
+      "冬季"
+    ],
+    "Setsubun": [
+      "節分"
+    ],
+    "Valentine's Day": [
+      "バレンタイン"
+    ],
+    "Hinamatsuri": [
+      "桃の節句・WhiteDay"
+    ],
+    "White Day": [
+      "桃の節句・WhiteDay"
+    ],
+    "Spring Bouquet Mode": [
+      "春の花束(周年記念)",
+      "春季"
+    ],
+    "Anniversary": [
+      "春の花束(周年記念)",
+      "春季"
+    ],
+    "Casual Spring": [
+      "春季"
+    ],
+    "Iris Mode": [
+      "春季"
+    ],
+    "Sakura Mode": [
+      "春季"
+    ],
+    "Rainy Season": [
+      "梅雨の時季"
+    ],
+    "Summer": [
+      "夏季",
+      "春季",
+      "梅雨の時季"
+    ],
+    "Casual Summer": [
+      "夏季",
+      "梅雨の時季"
+    ],
+    "Swimsuit Mode": [
+      "夏季",
+      "瑞雲祭り"
+    ],
+    "Yukata Mode": [
+      "秋季",
+      "夏季"
+    ],
+    "Oktoberfest": [
+      "秋季"
+    ],
+    "Casual Autumn": [
+      "秋季",
+      "「艦これ」観艦式"
+    ],
+    "Autumn Festival Happi Coat Mode": [
+      "秋季"
+    ],
+    "Saury Festival": [
+      "秋季"
+    ],
+    "Saury Fishing": [
+      "秋季"
+    ],
+    "Halloween": [
+      "秋季"
+    ],
+    "Sweet Potato Mode": [
+      "秋季",
+      "春季"
+    ],
+    "Christmas": [
+      "クリスマス"
+    ],
+    "Sukiya": [
+      "すき家コラボ"
+    ],
+    "Nakau": [
+      "なか卯コラボ"
+    ],
+    "Mitsukoshi": [
+      "三越・伊勢丹コラボ"
+    ],
+    "Zuiun Festival": [
+      "瑞雲祭り"
+    ],
+    "Lawson": [
+      "ローソンコラボ",
+      "秋季"
+    ],
+    "Final Battle": [
+      "決戦イベント"
+    ],
+    "Miscellaneous": [
+      "決戦イベント"
+    ],
+    "Android": [
+      "Android版先行試験運用"
+    ],
+    "Summer Uniform": [
+      "夏季"
+    ],
+    "Winter Uniform": [
+      "冬季"
+    ]
+  },
+  "section_categories": {
+    "年末年始": "winter",
+    "冬季": "winter",
+    "節分": "winter",
+    "バレンタイン": "winter",
+    "桃の節句・WhiteDay": "spring",
+    "春の花束(周年記念)": "spring",
+    "春季": "spring",
+    "梅雨の時季": "summer",
+    "夏季": "summer",
+    "秋季": "autumn",
+    "クリスマス": "winter",
+    "すき家コラボ": "other",
+    "Android版先行試験運用": "other",
+    "なか卯コラボ": "other",
+    "三越・伊勢丹コラボ": "other",
+    "瑞雲祭り": "other",
+    "ローソンコラボ": "other",
+    "「艦これ」観艦式": "other",
+    "決戦イベント": "other"
+  },
+  "ja_name_aliases": {
+    "大鯨/龍鳳": "Taigei",
+    "宗谷(灯台補給船)": "Souya (AGL)",
+    "宗谷(南極観測船)": "Souya (AGB)",
+    "宗谷(特務艦)": "Souya"
+  },
+  "extra_items": [
+    {
+      "category": "Winter",
+      "event": "New Year",
+      "file": "Ushio New Year 2016.png",
+      "damaged": "Ushio New Year 2016 dmg.png",
+      "caption": "Ushio 2016",
+      "reason": "on the English wiki but not listed on its Seasonal page; matches the Japanese wiki entry 年末年始 2016 潮(晴れ着mode) (checked 2026-11-28)"
+    },
+    {
+      "category": "Winter",
+      "event": "New Year",
+      "file": "Ushio Kai Ni New Year 2016.png",
+      "damaged": "Ushio Kai Ni New Year 2016 dmg.png",
+      "caption": "Ushio Kai Ni 2016",
+      "reason": "on the English wiki but not listed on its Seasonal page; matches the Japanese wiki entry 年末年始 2016 潮改二(晴れ着mode) (checked 2026-11-28)"
+    },
+    {
+      "category": "Winter",
+      "event": "Valentine's Day",
+      "file": "Ootomari Full Valentines 2026.png",
+      "damaged": "Ootomari Full Valentines 2026 Damaged.png",
+      "caption": "Ootomari 2026",
+      "reason": "on the English wiki but not listed on its Seasonal page; matches the Japanese wiki entry バレンタイン 2026 大泊(バレンタインmode) (checked 2026-11-28)"
+    },
+    {
+      "category": "Spring",
+      "event": "Anniversary",
+      "file": "Heian Maru Full 13th Anniversary 2026.png",
+      "damaged": "Heian Maru Full 13th Anniversary 2026 Damaged.png",
+      "caption": "Heian Maru 2026",
+      "reason": "on the English wiki but not listed on its Seasonal page; matches the Japanese wiki entry 春の花束(周年記念) 2026 平安丸(カクテルドレスmode) (checked 2026-11-28)"
+    },
+    {
+      "category": "Spring",
+      "event": "Anniversary",
+      "file": "Heian Maru Kai Full 13th Anniversary 2026.png",
+      "damaged": "Heian Maru Kai Full 13th Anniversary 2026 Damaged.png",
+      "caption": "Heian Maru Kai 2026",
+      "reason": "on the English wiki but not listed on its Seasonal page; matches the Japanese wiki entry 春の花束(周年記念) 2026 平安丸改(カクテルドレスmode) (checked 2026-11-28)"
+    },
+    {
+      "category": "Summer",
+      "event": "Swimsuit Mode",
+      "file": "Libeccio Summer.png",
+      "damaged": "Libeccio Summer dmg.png",
+      "caption": "Libeccio 2016",
+      "reason": "on the English wiki but not listed on its Seasonal page; matches the Japanese wiki entry 夏季 2016 Libeccio(水着mode) (checked 2026-11-28)"
+    },
+    {
+      "category": "Others",
+      "event": "Android",
+      "file": "Shiratsuyu Mobile.png",
+      "damaged": "Shiratsuyu Mobile dmg.png",
+      "caption": "Shiratsuyu 2016",
+      "reason": "on the English wiki but not listed on its Seasonal page; matches the Japanese wiki entry Android版先行試験運用 2016 白露(携帯mode) (checked 2026-11-28)"
+    },
+    {
+      "category": "Autumn",
+      "event": "Casual Autumn",
+      "file": "KanMusu132FallCasual.png",
+      "damaged": "KanMusu132FallCasualDmg.png",
+      "caption": "Akigumo 2017",
+      "reason": "on the English wiki but not listed on its Seasonal page; matches the Japanese wiki entry 秋季 2017 秋雲(秋の私服mode); 132 is Akigumo's card number (checked 2026-11-28)"
+    },
+    {
+      "category": "Summer",
+      "event": "Summer Uniform",
+      "file": "Naganami Kai Ni Full Summer Uniform.png",
+      "damaged": "Naganami Kai Ni Full Summer Uniform Damaged.png",
+      "caption": "Naganami Kai Ni 2018",
+      "reason": "on the English wiki but not listed on its Seasonal page; matches the Japanese wiki entry 夏季 2018 長波改二(夏服mode); the English wiki lists uniforms in a table without images (checked 2026-11-28)"
+    },
+    {
+      "category": "Winter",
+      "event": "Winter Uniform",
+      "file": "Shigure Kai Full Winter Uniform 2023.png",
+      "damaged": "Shigure Kai Full Winter Uniform 2023 Damaged.png",
+      "caption": "Shigure Kai San 2023",
+      "reason": "on the English wiki but not listed on its Seasonal page; matches the Japanese wiki entry 冬季 2023 時雨改三(秋冬mode); the English wiki's Uniforms table names Shigure Kai San (checked 2026-11-28)"
+    },
+    {
+      "category": "Summer",
+      "event": "Swimsuit Mode",
+      "file": "Kazagumo Full Summer 2020.png",
+      "damaged": "Kazagumo Full Summer 2020 Damaged.png",
+      "caption": "Kazagumo 2020",
+      "reason": "on the English wiki but listed neither on its Seasonal page nor on the Japanese wiki; a swimsuit image of Kazagumo (base) for summer 2020 (checked by viewing the image, 2026-11-28)"
+    },
+    {
+      "category": "Winter",
+      "event": "New Year",
+      "file": "Taigei New Year 2016.png",
+      "caption": "Taigei 2016",
+      "reason": "on the English wiki but not listed on its Seasonal page; a kimono image matching the Japanese wiki entry 年末年始 2016 大鯨/龍鳳(晴れ着mode) (checked by viewing the image, 2026-11-28)",
+      "damaged": "Taigei New Year 2016 dmg.png"
+    },
+    {
+      "category": "Winter",
+      "event": "Winter Uniform",
+      "file": "Asagumo Full Fall 2018.png",
+      "damaged": "Asagumo Full Fall 2018 Damaged.png",
+      "caption": "Asagumo 2018",
+      "reason": "seasonal uniform change listed in the English wiki's Uniforms table (not on the Japanese wiki's list); added because the user chose to include everything (2026-11-28)"
+    },
+    {
+      "category": "Winter",
+      "event": "Winter Uniform",
+      "file": "Yamagumo Fall 2018.png",
+      "damaged": "Yamagumo Fall 2018 Damaged.png",
+      "caption": "Yamagumo 2018",
+      "reason": "seasonal uniform change listed in the English wiki's Uniforms table (not on the Japanese wiki's list); added because the user chose to include everything (2026-11-28)"
+    },
+    {
+      "category": "Winter",
+      "event": "Winter Uniform",
+      "file": "Minegumo Full Winter Uniform 2022.png",
+      "damaged": "Minegumo Full Winter Uniform 2022 Damaged.png",
+      "caption": "Minegumo 2022",
+      "reason": "seasonal uniform change listed in the English wiki's Uniforms table (not on the Japanese wiki's list); added because the user chose to include everything (2026-11-28)"
+    },
+    {
+      "category": "Winter",
+      "event": "Winter Uniform",
+      "file": "Natsugumo Full Winter Uniform 2022.png",
+      "damaged": "Natsugumo Full Winter Uniform 2022 Damaged.png",
+      "caption": "Natsugumo 2022",
+      "reason": "seasonal uniform change listed in the English wiki's Uniforms table (not on the Japanese wiki's list); added because the user chose to include everything (2026-11-28)"
+    },
+    {
+      "category": "Winter",
+      "event": "Winter Uniform",
+      "file": "Natsugumo Kai Full Autumn 2022.png",
+      "damaged": "Natsugumo Kai Full Autumn 2022 Damaged.png",
+      "caption": "Natsugumo Kai 2022",
+      "reason": "seasonal uniform change listed in the English wiki's Uniforms table (not on the Japanese wiki's list); added because the user chose to include everything (2026-11-28)"
+    },
+    {
+      "category": "Winter",
+      "event": "Winter Uniform",
+      "file": "Takanami Kai Ni Full Autumn 2021.png",
+      "damaged": "Takanami Kai Ni Full Autumn 2021 Damaged.png",
+      "caption": "Takanami Kai Ni 2021",
+      "reason": "seasonal uniform change listed in the English wiki's Uniforms table (not on the Japanese wiki's list); added because the user chose to include everything (2026-11-28); the image shows the long-sleeved winter uniform"
+    },
+    {
+      "category": "Summer",
+      "event": "Summer Uniform",
+      "file": "KanMusu343SummerCasualCG.png",
+      "damaged": "KanMusu343SummerCasualCGDmg.png",
+      "caption": "Naganami Kai Ni 2018",
+      "reason": "English wiki image 'SummerCasual' of card 343 (Naganami Kai Ni), not listed on either wiki's list; year 2018 is a guess (uploaded in the 2019 batch of older files); added because the user chose to include everything (2026-11-28)"
+    },
+    {
+      "category": "Summer",
+      "event": "Swimsuit Mode",
+      "file": "Chougei Full Summer 2022 2.png",
+      "damaged": "Chougei Full Summer 2022 2 Damaged.png",
+      "caption": "Chougei 2022",
+      "reason": "second version of Chougei's 2022 swimsuit on the English wiki (not on its Seasonal page); added because the user chose to include everything (2026-11-28)"
+    },
+    {
+      "category": "Winter",
+      "event": "Manual",
+      "file": "manual/01-normal.png",
+      "damaged": "manual/01-damaged.png",
+      "caption": "Zuihou Kai Ni B 2023",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/5720_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (年末年始 2023); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #1"
+    },
+    {
+      "category": "Spring",
+      "event": "Manual",
+      "file": "manual/02-normal.png",
+      "damaged": "manual/02-damaged.png",
+      "caption": "Fletcher Kai Mod.2 2022",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/5638_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (春の花束(周年記念) 2022); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #2"
+    },
+    {
+      "category": "Spring",
+      "event": "Manual",
+      "file": "manual/03-normal.png",
+      "damaged": "manual/03-damaged.png",
+      "caption": "Fletcher Mk.II 2022",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/5639_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (春の花束(周年記念) 2022); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #3"
+    },
+    {
+      "category": "Summer",
+      "event": "Manual",
+      "file": "manual/04-normal.png",
+      "damaged": "manual/04-damaged.png",
+      "caption": "Yuugumo Kai Ni 2018",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/normal/0342s_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2018); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #4"
+    },
+    {
+      "category": "Summer",
+      "event": "Manual",
+      "file": "manual/05-normal.png",
+      "damaged": "manual/05-damaged.png",
+      "caption": "Makigumo Kai Ni 2021",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/normal/0363s_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2021); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #5"
+    },
+    {
+      "category": "Summer",
+      "event": "Manual",
+      "file": "manual/06-normal.png",
+      "damaged": "manual/06-damaged.png",
+      "caption": "Kazagumo Kai Ni 2021",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/normal/0364s_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2021); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #6"
+    },
+    {
+      "category": "Summer",
+      "event": "Manual",
+      "file": "manual/07-normal.png",
+      "damaged": "manual/07-damaged.png",
+      "caption": "Okinami Kai Ni 2021",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/normal/0369s_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2021); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #7"
+    },
+    {
+      "category": "Summer",
+      "event": "Manual",
+      "file": "manual/08-normal.png",
+      "damaged": "manual/08-damaged.png",
+      "caption": "Takanami Kai Ni 2021",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/normal/0449s_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2021); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #8"
+    },
+    {
+      "category": "Summer",
+      "event": "Manual",
+      "file": "manual/09-normal.png",
+      "damaged": "manual/09-damaged.png",
+      "caption": "Asashimo Kai Ni 2021",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/normal/0378as_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2021); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #9"
+    },
+    {
+      "category": "Summer",
+      "event": "Manual",
+      "file": "manual/10-normal.png",
+      "damaged": "manual/10-damaged.png",
+      "caption": "Haruna Kai Ni C 2023",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/5750_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2023); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #10"
+    },
+    {
+      "category": "Summer",
+      "event": "Manual",
+      "file": "manual/11-normal.png",
+      "damaged": "manual/11-damaged.png",
+      "caption": "Fujinami Kai Ni 2025",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/normal/0581s_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2025); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #11"
+    },
+    {
+      "category": "Summer",
+      "event": "Manual",
+      "file": "manual/12-normal.png",
+      "damaged": "manual/12-damaged.png",
+      "caption": "Hamanami Kai Ni 2025",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/normal/0583s_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2025); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #12"
+    },
+    {
+      "category": "Summer",
+      "event": "Manual",
+      "file": "manual/13-normal.png",
+      "damaged": "manual/13-damaged.png",
+      "caption": "Hayashimo Kai Ni 2025",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/normal/0556s_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2025); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #13"
+    },
+    {
+      "category": "Summer",
+      "event": "Manual",
+      "file": "manual/14-normal.png",
+      "damaged": "manual/14-damaged.png",
+      "caption": "Hayanami Kai Ni 2026",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/normal/0582s_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2026); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #14"
+    },
+    {
+      "category": "Summer",
+      "event": "Manual",
+      "file": "manual/15-normal.png",
+      "damaged": "manual/15-damaged.png",
+      "caption": "Tamanami Kai Ni 2026",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/normal/0623s_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (夏季 2026); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #15"
+    },
+    {
+      "category": "Summer",
+      "event": "Manual",
+      "file": "manual/16-normal.png",
+      "damaged": "manual/16-damaged.png",
+      "caption": "Suzunami Kai Ni 2026",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/normal/0624as_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists 涼波改二(夏服mode) 2026; image taken from kc-ko.com (艦娘画像（通常）, 涼波 改二（夏服）) at the user's request, 2026-11-29. Replaced the swimsuit image first taken here, which was the same picture as Suzunami Kai Ni Full Summer 2026.png"
+    },
+    {
+      "category": "Autumn",
+      "event": "Manual",
+      "file": "manual/17-normal.png",
+      "damaged": "manual/17-damaged.png",
+      "caption": "Murasame 2020",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/5478_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (秋季 2020); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #17"
+    },
+    {
+      "category": "Autumn",
+      "event": "Manual",
+      "file": "manual/18-normal.png",
+      "damaged": "manual/18-damaged.png",
+      "caption": "Murasame Kai Ni 2020",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/5479a_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (秋季 2020); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #18"
+    },
+    {
+      "category": "Autumn",
+      "event": "Manual",
+      "file": "manual/19-normal.png",
+      "damaged": "manual/19-damaged.png",
+      "caption": "Brooklyn Kai 2022",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/5686_03.png (damaged: _04)",
+      "reason": "not on the English wiki; the Japanese wiki lists it (秋季 2022); image taken from kc-ko.com at the user's request (2026-11-29), see projects/kc-seasonal/missing-images.md #19"
+    },
+    {
+      "category": "Winter",
+      "event": "Manual",
+      "file": "manual/20-normal.png",
+      "damaged": "manual/20-damaged.png",
+      "caption": "Murakumo Kai Ni 2016",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/5264_03.png (damaged: _04)",
+      "reason": "listed on kc-ko.com as 「叢雲 改二（2016-バレンタイン）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #20"
+    },
+    {
+      "category": "Winter",
+      "event": "Manual",
+      "file": "manual/21-normal.png",
+      "damaged": "manual/21-damaged.png",
+      "caption": "Akigumo 2021",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/5602_03.png (damaged: _04)",
+      "reason": "listed on kc-ko.com as 「秋雲（2021-修羅場？）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #21"
+    },
+    {
+      "category": "Spring",
+      "event": "Manual",
+      "file": "manual/22-normal.png",
+      "damaged": "manual/22-damaged.png",
+      "caption": "Fletcher Mk.II 2023",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/5966_03.png (damaged: _04)",
+      "reason": "listed on kc-ko.com as 「Fletcher改 Mk.II（2023-10周年記念ホワイトドレス）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #22"
+    },
+    {
+      "category": "Autumn",
+      "event": "Manual",
+      "file": "manual/23-normal.png",
+      "damaged": "manual/23-damaged.png",
+      "caption": "Amagiri Kai Ni D 2024",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/5904_03.png (damaged: _04)",
+      "reason": "listed on kc-ko.com as 「天霧 改二丁（2024-ガチ魚屋）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #23"
+    },
+    {
+      "category": "Autumn",
+      "event": "Manual",
+      "file": "manual/24-normal.png",
+      "damaged": "manual/24-damaged.png",
+      "caption": "Zuihou Kai Ni B 2024",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/5899_03.png (damaged: _04)",
+      "reason": "listed on kc-ko.com as 「瑞鳳 改二乙（2024-Halloween）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #24"
+    },
+    {
+      "category": "Spring",
+      "event": "Manual",
+      "file": "manual/25-normal.png",
+      "damaged": "manual/25-damaged.png",
+      "caption": "UIT-24 2025",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/5981_03.png (damaged: _04)",
+      "reason": "listed on kc-ko.com as 「UIT-24（2025-フォーマル）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #25"
+    },
+    {
+      "category": "Spring",
+      "event": "Manual",
+      "file": "manual/26-normal.png",
+      "damaged": "manual/26-damaged.png",
+      "caption": "I-503 2025",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/5982_03.png (damaged: _04)",
+      "reason": "listed on kc-ko.com as 「伊503（2025-フォーマル）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #26"
+    },
+    {
+      "category": "Spring",
+      "event": "Manual",
+      "file": "manual/27-normal.png",
+      "damaged": "manual/27-damaged.png",
+      "caption": "Gotland Andra 2025",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/5974_03.png (damaged: _04)",
+      "reason": "listed on kc-ko.com as 「Gotland andra（2025-フォーマルドレス）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #27"
+    },
+    {
+      "category": "Autumn",
+      "event": "Manual",
+      "file": "manual/28-normal.png",
+      "damaged": "manual/28-damaged.png",
+      "caption": "UIT-25 2025",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/6048_03.png (damaged: _04)",
+      "reason": "listed on kc-ko.com as 「UIT-25（2025-Halloween）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #28"
+    },
+    {
+      "category": "Spring",
+      "event": "Manual",
+      "file": "manual/29-normal.png",
+      "damaged": "manual/29-damaged.png",
+      "caption": "Akebono Kai Ni 2025",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/5972_03.png (damaged: _04)",
+      "reason": "listed on kc-ko.com as 「曙 改二（2025-パーティ）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #29"
+    },
+    {
+      "category": "Summer",
+      "event": "Manual",
+      "file": "manual/30-normal.png",
+      "damaged": "manual/30-damaged.png",
+      "caption": "Zuikaku Kai 2025",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/6017_03.png (damaged: _04)",
+      "reason": "listed on kc-ko.com as 「瑞鶴改（2025-水着）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #30"
+    },
+    {
+      "category": "Summer",
+      "event": "Manual",
+      "file": "manual/31-normal.png",
+      "damaged": "manual/31-damaged.png",
+      "caption": "Zuikaku Kai Ni A 2025",
+      "source": "manual",
+      "origin": "http://kc-ko.com/img/kanmusu/limited/6018_03.png (damaged: _04)",
+      "reason": "listed on kc-ko.com as 「瑞鶴 改二甲（2025-水着）」 but on neither the English wiki nor the Japanese wiki's list; image taken from kc-ko.com at the user's request (2026-11-29); mode name from the kc-ko label; see projects/kc-seasonal/missing-images.md #31"
+    }
+  ],
+  "pairs": {
+    "Ooyodo Sukiya dmg.png": "Ooyodo NPC Spring.png",
+    "Akashi Sukiya dmg.png": "Akashi NPC Spring.png"
+  },
+  "mode_keywords": {
+    "Surigao": "スリガオ海峡突入mode",
+    "Engano": "エンガノ岬決戦mode"
+  },
+  "mode_by_event": {
+    "Saury Festival": "秋刀魚mode",
+    "Saury Fishing": "秋刀魚mode",
+    "Halloween": "ハロウィンmode",
+    "Yukata Mode": "浴衣mode",
+    "Swimsuit Mode": "水着mode",
+    "Christmas": "Xmasmode",
+    "New Year": "晴れ着mode",
+    "New Year Miko": "巫女mode",
+    "Rainy Season": "梅雨mode",
+    "Setsubun": "節分mode",
+    "Valentine's Day": "バレンタインmode",
+    "Spring Bouquet Mode": "春の花束mode",
+    "Hinamatsuri": "桃の節句mode",
+    "Sukiya": "牛丼mode",
+    "Zuiun Festival": "瑞雲mode",
+    "Casual Spring": "お出掛けmode",
+    "Casual Summer": "夏の私服mode",
+    "Casual Autumn": "秋の私服mode",
+    "Casual Winter": "冬の私服mode",
+    "Oktoberfest": "オクトーバーフェストmode"
+  }
+}

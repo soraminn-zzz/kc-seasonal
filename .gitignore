@@ -1,0 +1,10 @@
+.env
+.cache/
+# Downloaded source data (no license to redistribute) and images.
+data/sources/
+data/images/
+data/manual-images/
+web/node_modules/
+web/dist/
+site/
+.wrangler/

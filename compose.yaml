@@ -1,0 +1,76 @@
+services:
+  app:
+    build:
+      context: .
+    # Run as the host user so files created in the bind mount are not owned by root.
+    user: "${UID:-1000}:${GID:-1000}"
+    environment:
+      HOME: /tmp
+      GOCACHE: /app/.cache/go-build
+      GOMODCACHE: /app/.cache/mod
+      GOFLAGS: -buildvcs=false
+      DATABASE_URL: postgres://${POSTGRES_USER:?Set POSTGRES_USER in .env}:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@db:5432/${POSTGRES_DB:?Set POSTGRES_DB in .env}?sslmode=disable
+    volumes:
+      - .:/app
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # API server for development: docker compose up server web
+  server:
+    build:
+      context: .
+    user: "${UID:-1000}:${GID:-1000}"
+    environment:
+      HOME: /tmp
+      GOCACHE: /app/.cache/go-build
+      GOMODCACHE: /app/.cache/mod
+      GOFLAGS: -buildvcs=false
+      DATABASE_URL: postgres://${POSTGRES_USER:?Set POSTGRES_USER in .env}:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@db:5432/${POSTGRES_DB:?Set POSTGRES_DB in .env}?sslmode=disable
+    volumes:
+      - .:/app
+    command: ["go", "run", "./cmd/server"]
+    ports:
+      - "127.0.0.1:8081:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # Front end (React + TypeScript, Vite) with pnpm. /api and /images are
+  # proxied to the server service.
+  web:
+    image: node:24-slim
+    user: "${UID:-1000}:${GID:-1000}"
+    working_dir: /app/web
+    environment:
+      HOME: /tmp
+      COREPACK_HOME: /app/.cache/corepack
+      COREPACK_ENABLE_DOWNLOAD_PROMPT: "0"
+      PNPM_HOME: /app/.cache/pnpm
+      npm_config_store_dir: /app/.cache/pnpm-store
+      API_TARGET: http://server:8080
+    volumes:
+      - .:/app
+    command: ["sh", "-c", "corepack pnpm install --frozen-lockfile && corepack pnpm dev --host 0.0.0.0"]
+    ports:
+      - "127.0.0.1:5173:5173"
+
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?Set POSTGRES_DB in .env}
+      POSTGRES_USER: ${POSTGRES_USER:?Set POSTGRES_USER in .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    # 5433 so it does not clash with KcProg's database on 5432.
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 2s
+      timeout: 5s
+      retries: 15
+
+volumes:
+  postgres_data:

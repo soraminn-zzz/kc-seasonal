@@ -1,0 +1,218 @@
+{
+  "_note": "Costume groups for the top buttons of the site (2026-11-29, the user chose to sort by costume). Each mode name belongs to exactly one group; import-seasonal puts unknown modes in その他 and warns. Groups are shown in this order.",
+  "groups": [
+    {
+      "name": "水着",
+      "modes": [
+        "水着mode",
+        "水着差分mode",
+        "欧州遠征水着mode",
+        "水着mode withド・ドドンパ",
+        "日焼け差分mode",
+        "夏の限定差分mode",
+        "夏真っ盛りmode",
+        "夏のお嬢さんmode"
+      ]
+    },
+    {
+      "name": "浴衣",
+      "modes": [
+        "浴衣mode",
+        "夏祭り浴衣mode",
+        "初秋の浴衣mode",
+        "浴衣差分mode",
+        "浴衣mode差分"
+      ]
+    },
+    {
+      "name": "晴れ着・新春",
+      "modes": [
+        "晴れ着mode",
+        "新春mode",
+        "新春祝酒mode",
+        "七草粥mode"
+      ]
+    },
+    {
+      "name": "巫女",
+      "modes": [
+        "巫女mode",
+        "御神酒mode"
+      ]
+    },
+    {
+      "name": "節分",
+      "modes": [
+        "節分mode",
+        "お給仕mode"
+      ]
+    },
+    {
+      "name": "バレンタイン",
+      "modes": [
+        "バレンタインmode",
+        "バレンタイン差分mode",
+        "私服お出かけmode(バレンタイン仕様)"
+      ]
+    },
+    {
+      "name": "桃の節句・WhiteDay",
+      "modes": [
+        "桃の節句mode",
+        "桃の節句差分mode",
+        "WhiteDay mode"
+      ]
+    },
+    {
+      "name": "花束・周年",
+      "modes": [
+        "春の花束mode",
+        "花束mode",
+        "お祝いmode",
+        "八周年mode",
+        "九周年mode",
+        "十周年mode",
+        "十一周年mode",
+        "パーティーmode"
+      ]
+    },
+    {
+      "name": "ドレス・フォーマル",
+      "modes": [
+        "フォーマルドレスmode",
+        "フォーマルmode",
+        "カクテルドレスmode",
+        "10周年記念ホワイトドレスmode"
+      ]
+    },
+    {
+      "name": "私服・お出掛け",
+      "modes": [
+        "お出掛けmode",
+        "春のお出掛けmode",
+        "春の私服mode",
+        "春mode",
+        "お花見mode",
+        "桜mode",
+        "菖蒲mode",
+        "初夏の休日mode",
+        "春夏お出掛け私服mode",
+        "鎮守府遠征お出掛けmode",
+        "睡眠mode",
+        "秋の私服mode",
+        "秋の私服/ハロウィンmode",
+        "秋の私服/晩秋mode",
+        "秋の私服/秋刀魚mode",
+        "冬の私服mode",
+        "お買い物mode",
+        "お芋mode",
+        "お芋リスペクトmode"
+      ]
+    },
+    {
+      "name": "制服（夏服・冬服）",
+      "modes": [
+        "夏服mode",
+        "冬服mode",
+        "秋冬mode",
+        "かき氷mode"
+      ]
+    },
+    {
+      "name": "梅雨",
+      "modes": [
+        "梅雨mode"
+      ]
+    },
+    {
+      "name": "秋刀魚・漁",
+      "modes": [
+        "秋刀魚mode",
+        "秋刀魚(つみれ汁量産)mode",
+        "秋刀魚祭り差分mode",
+        "秋刀魚ガチ仕入れmode",
+        "F作業mode",
+        "F作業(釣りアゲ)mode",
+        "ガチF作業mode",
+        "ガチ漁師mode",
+        "ガチ魚屋mode",
+        "改二専用F作業mode",
+        "秋の味覚mode"
+      ]
+    },
+    {
+      "name": "ハロウィン",
+      "modes": [
+        "ハロウィンmode",
+        "ハロウィン差分mode"
+      ]
+    },
+    {
+      "name": "Xmas",
+      "modes": [
+        "Xmasmode",
+        "Xmas差分mode"
+      ]
+    },
+    {
+      "name": "祭り・法被",
+      "modes": [
+        "法被mode",
+        "秋祭り法被mode",
+        "瑞雲mode",
+        "鉄骨番長mode",
+        "鰻祭りmode",
+        "オクトーバーフェストmode",
+        "観艦式mode"
+      ]
+    },
+    {
+      "name": "修羅場・コミケ",
+      "modes": [
+        "修羅場mode",
+        "修羅場？mode",
+        "修羅場やや進捗mode",
+        "修羅場差分mode",
+        "超修羅場mode",
+        "超修羅場差分mode",
+        "超スーパー修羅場mode",
+        "超スーパー徹夜mode",
+        "売り子mode",
+        "打ち上げmode",
+        "打上げ戦利品mode",
+        "麦酒乾杯mode"
+      ]
+    },
+    {
+      "name": "食べ物コラボ",
+      "modes": [
+        "牛丼mode",
+        "親子丼mode",
+        "カツ丼mode",
+        "うどんmode",
+        "買い出しmode",
+        "炒飯mode",
+        "シュークリームmode",
+        "ミルフィーユmode",
+        "モンブランmode",
+        "もぐもぐmode",
+        "特別限定差分mode"
+      ]
+    },
+    {
+      "name": "決戦",
+      "modes": [
+        "スリガオ海峡突入mode",
+        "エンガノ岬決戦mode"
+      ]
+    },
+    {
+      "name": "その他",
+      "modes": [
+        "大掃除mode",
+        "年末大掃除mode",
+        "携帯mode"
+      ]
+    }
+  ]
+}
